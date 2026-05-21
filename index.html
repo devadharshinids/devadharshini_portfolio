@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deva Dharshini | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      padding: 80px 0;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      max-width: 750px;
+      font-size: 18px;
+    }
+
+    .tag {
+      color: #60a5fa;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes glow {
+      0% {
+        box-shadow: 0 0 0px rgba(37,99,235,0.4);
+      }
+      50% {
+        box-shadow: 0 0 25px rgba(37,99,235,0.7);
+      }
+      100% {
+        box-shadow: 0 0 0px rgba(37,99,235,0.4);
+      }
+    }
+
+    .btn {
+      padding: 12px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-outline {
+      border: 1px solid #334155;
+      color: white;
+    }
+
+    .btn-outline:hover {
+      border-color: #60a5fa;
+    }
+
+    section {
+      margin-top: 70px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 25px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+
+    .card {
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      background: #111827;
+      border: 1px solid #1e293b;
+      padding: 20px;
+      border-radius: 18px;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: #3b82f6;
+      box-shadow: 0 10px 30px rgba(37,99,235,0.15);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #f8fafc;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      font-size: 15px;
+    }
+
+    .experience-item {
+      transition: transform 0.3s ease, border-color 0.3s ease;
+      animation: fadeUp 0.8s ease forwards;
+      background: #111827;
+      border: 1px solid #1e293b;
+      padding: 25px;
+      border-radius: 18px;
+      margin-bottom: 20px;
+    }
+
+    .experience-item:hover {
+      transform: translateY(-5px);
+      border-color: #3b82f6;
+    }
+
+    .experience-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+
+    .experience-header h3 {
+      font-size: 24px;
+    }
+
+    .company {
+      color: #60a5fa;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      color: #cbd5e1;
+    }
+
+    footer {
+      margin-top: 80px;
+      text-align: center;
+      color: #94a3b8;
+      padding-bottom: 30px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" style="animation: fadeUp 1s ease;">
+
+    <section class="hero">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;margin-bottom:40px;">
+        <div>
+          <p style="color:#94a3b8;font-size:14px;">📍 Salem, Tamil Nadu, India</p>
+        </div>
+        <div style="display:flex;gap:15px;flex-wrap:wrap;">
+          <span style="background:#111827;border:1px solid #1e293b;padding:10px 16px;border-radius:12px;color:#cbd5e1;">📧 devadharshinidhanapal@gmail.com</span>
+          <span style="background:#111827;border:1px solid #1e293b;padding:10px 16px;border-radius:12px;color:#cbd5e1;">📱 +91 9360667749</span>
+        </div>
+      </div>
+      <p class="tag">Full Stack Software Engineer</p>
+      <h1>Deva Dharshini DS</h1>
+      <p>
+        Software Engineer with 2 years of startup experience building scalable web and mobile applications using React.js, React Native, Node.js, Express.js, and MongoDB.
+        Experienced in realtime systems, authentication workflows, payment integrations, and product-focused engineering.
+      </p>
+
+      <div class="buttons">
+        <a href="#contact" class="btn btn-primary" style="animation: glow 3s infinite;">Contact Me</a>
+        <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" class="btn btn-outline">LinkedIn</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tech Stack</h2>
+      <div class="skills-grid">
+        <div class="card">React.js</div>
+        <div class="card">React Native</div>
+        <div class="card">Node.js</div>
+        <div class="card">Express.js</div>
+        <div class="card">MongoDB</div>
+        <div class="card">TypeScript</div>
+        <div class="card">AWS</div>
+        <div class="card">Firebase</div>
+        <div class="card">Socket.IO</div>
+        <div class="card">REST APIs</div>
+        <div class="card">Cloudflare R2</div>
+        <div class="card">Microservices</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="experience-item">
+        <div class="experience-header">
+          <div>
+            <h3>Developer</h3>
+            <p class="company">Justo Global</p>
+          </div>
+          <p>Jan 2026 – Present</p>
+        </div>
+
+        <ul>
+          <li>Leading development of Steward, a service marketplace platform with realtime booking, reviews, and support workflows.</li>
+          <li>Designed signed one-time-token authentication flow for secure cross-platform access.</li>
+          <li>Integrated Rocket.Chat for realtime communication and support systems.</li>
+          <li>Worked on architecture decisions, deployment workflows, debugging, and production rollout.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="experience-header">
+          <div>
+            <h3>Junior Developer</h3>
+            <p class="company">Justo Global</p>
+          </div>
+          <p>Jun 2024 – Dec 2025</p>
+        </div>
+
+        <ul>
+          <li>Integrated Stripe payment workflows and donor management systems.</li>
+          <li>Migrated storage architecture to Cloudflare R2.</li>
+          <li>Upgraded backend microservices to Node.js v22.</li>
+          <li>Built QR-based attendance and authentication workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="projects-grid">
+        <div class="card">
+          <h3>Steward</h3>
+          <p>
+            Marketplace platform enabling users to post services, book providers, communicate in realtime, and manage support workflows.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Food Ordering App</h3>
+          <p>
+            React Native based food ordering application with realtime order management and backend APIs built using Node.js and MongoDB.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <h3>Email</h3>
+          <p>devadharshinidhanapal@gmail.com</p>
+        </div>
+
+        <div class="card">
+          <h3>Phone</h3>
+          <p>+91 9360667749</p>
+        </div>
+
+        <div class="card">
+          <h3>Location</h3>
+          <p>Salem, Tamil Nadu, India</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Built with HTML & CSS • Designed for product engineering roles</p>
+    </footer>
+
+  </div>
+</body>
+</html>
